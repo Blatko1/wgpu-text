@@ -364,6 +364,7 @@ fn create_depth_view(
         usage: wgpu::TextureUsages::RENDER_ATTACHMENT,
         label: Some("Depth Texture"),
         view_formats: &[],
+        texture_binding_view_dimension: None,
     });
 
     depth_texture.create_view(&wgpu::TextureViewDescriptor::default())
