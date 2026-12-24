@@ -1,5 +1,14 @@
 # Changelog
 
+## v31.0.1
+
+- Support multiple text batches per frame - by @VladasZ in [#48](https://github.com/Blatko1/wgpu-text/pull/48)
+- `wgpu` crate version -> 31.0.1
+- `pollster` crate version in examples -> 1.0.3
+- `env_logger` crate version -> 0.11.13
+- `rand` crate version in examples -> 0.10.5
+- Minor example updates following the new `wgpu` version
+
 ## v30.0.1
 
 - expose custom layout queueing and bounds - by @VladasZ in [#47](https://github.com/Blatko1/wgpu-text/pull/47)

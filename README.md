@@ -19,7 +19,7 @@ Add the following to your `Cargo.toml` file:
 
 ```toml
 [dependencies]
-wgpu_text = "30.0.1"
+wgpu_text = "31.0.1"
 ```
  
 ## **Usage**
