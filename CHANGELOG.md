@@ -3,11 +3,15 @@
 ## v31.0.1
 
 - Support multiple text batches per frame - by @VladasZ in [#48](https://github.com/Blatko1/wgpu-text/pull/48)
-- `wgpu` crate version -> 31.0.1
-- `pollster` crate version in examples -> 1.0.3
-- `env_logger` crate version -> 0.11.13
-- `rand` crate version in examples -> 0.10.5
-- Minor example updates following the new `wgpu` version
+- Expose section_hasher on BrushBuilder - by @jvalol in [#50](https://github.com/Blatko1/wgpu-text/pull/50)
+- Brush builder can turn the multithreaded glyph cache off - by @VladasZ in [#49](https://github.com/Blatko1/wgpu-text/pull/49)
+- Changes by @XCemaXX in [#51](https://github.com/Blatko1/wgpu-text/pull/51):
+    - `wgpu` crate version -> 31.0.1
+    - `log` crate version -> 0.4.35
+    - `env_logger` crate version -> 0.11.13
+    - `pollster` crate version in examples -> 1.0.3
+    - `rand` crate version in examples -> 0.10.5
+    - Minor example updates following the new `wgpu` version
 
 ## v30.0.1
 

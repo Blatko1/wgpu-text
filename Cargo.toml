@@ -14,8 +14,8 @@ include = ["src/**/*", "LICENSE", "Cargo.toml", "README.md", ".gitignore"]
 [dependencies]
 wgpu = "31.0.1"
 glyph_brush = "0.7.12"
-log = "^0.4.34"
-bytemuck = { version = "^1.25.2", features = ["derive"] }
+log = "0.4.35"
+bytemuck = { version = "1.25.2", features = ["derive"] }
 
 [dev-dependencies]
 wgpu = { version = "31.0.1", features = ["spirv"] }
